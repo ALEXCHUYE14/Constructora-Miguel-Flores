@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Miguel Flores | Construcción y Remodelación</title>
+    <meta name="description" content="Proyectos de construcción y remodelación con calidad y diseño.">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;800;900&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <a href="https://wa.me/521234567890?text=Hola%20Miguel,%20me%20gustaría%20cotizar%20un%20proyecto." class="whatsapp-float" target="_blank" rel="noopener">
+        <i class="fab fa-whatsapp"></i>
+        <span>¡Hablemos!</span>
+    </a>
+
+    <header>
+        <nav class="navbar" id="navbar" aria-label="Navegación principal">
+            <div class="logo">MIGUEL<span>FLORES</span></div>
+            <div class="nav-right">
+                <button class="burger" id="burger" aria-label="Abrir menú">
+                <span class="burger-line"></span>
+                <span class="burger-line"></span>
+                <span class="burger-line"></span>
+                </button>
+            </div>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#inicio" data-i18n="nav.inicio">Inicio</a></li>
+                <li><a href="#servicios" data-i18n="nav.servicios">Servicios</a></li>
+                <li><a href="#proyectos" data-i18n="nav.proyectos">Proyectos</a></li>
+                <li><a href="#testimonios" data-i18n="nav.clientes">Clientes</a></li>
+                <li><a href="#contacto" class="btn-nav" data-i18n="nav.contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="inicio" class="hero">
+            <picture class="hero-picture">
+                <source srcset="img/imagen 1.jpeg" type="image/jpeg">
+                <img class="hero-img" src="img/imagen 1.jpeg" alt="Portada proyecto">
+                </picture>
+                <div class="overlay"></div>
+                <div class="hero-content" data-aos="zoom-out">
+                    <h1 data-i18n="hero.title">TRANSFORMAMOS VISIONES EN <span data-i18n="hero.title.highlight">REALIDAD</span></h1>
+                    <p data-i18n="hero.lead">Diseño, ejecución y acabados de alta calidad para proyectos residenciales y comerciales.</p>
+                    <div class="hero-btns">
+                        <a href="#presupuesto" class="btn-primary" data-i18n="hero.cta1">Calcular Presupuesto</a>
+                        <a href="#contacto" class="btn-secondary" data-i18n="hero.cta2">Contacto Directo</a>
+                    </div>
+                </div>
+        </section>
+
+        <section id="servicios" class="services">
+            <div class="container">
+                <h2 class="section-title" data-aos="fade-up" data-i18n="services.title">Nuestros Servicios</h2>
+                <div class="services-grid">
+                    <article class="card" data-aos="fade-up">
+                        <i class="fas fa-hard-hat"></i>
+                        <h3 data-i18n="services.s1.title">Obra Civil & Estructuras</h3>
+                        <p data-i18n="services.s1.desc">Cimentaciones, estructuras y obra gruesa con calidad garantizada.</p>
+                    </article>
+                    <article class="card" data-aos="fade-up" data-aos-delay="100">
+                        <i class="fas fa-paint-roller"></i>
+                        <h3 data-i18n="services.s2.title">Remodelaciones Integrales</h3>
+                        <p data-i18n="services.s2.desc">Renovaciones que transforman espacios, desde concepto hasta entrega.</p>
+                    </article>
+                    <article class="card" data-aos="fade-up" data-aos-delay="200">
+                        <i class="fas fa-tools"></i>
+                        <h3 data-i18n="services.s3.title">Acabados de Lujo</h3>
+                        <p data-i18n="services.s3.desc">Materiales premium y mano de obra especializada para resultados impecables.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="proyectos" class="portfolio">
+            <div class="container">
+                <h2 class="section-title" data-aos="fade-up" data-i18n="projects.title">Proyectos Recientes</h2>
+                <div class="portfolio-grid">
+                    <!-- Imagen 1 -->
+                    <figure class="portfolio-item" data-type="image">
+                        <picture>
+                            <source srcset="img/imagen 1.jpeg" type="image/jpeg">
+                            <img src="img/imagen 1.jpeg" alt="Construcción Edificio Corporativo">
+                        </picture>
+                        <figcaption class="item-overlay">
+                            <h3 data-i18n="projects.p1.title">Edificio Corporativo</h3>
+                            <p data-i18n="projects.p1.desc">Construcción de 5 pisos, Ciudad de México.</p>
+                        </figcaption>
+                    </figure>
+
+                    <!-- Video 1 -->
+                    <figure class="portfolio-item" data-type="video">
+                        <picture>
+                            <source srcset="img/imagen 1.jpeg" type="image/jpeg">
+                            <img src="img/imagen 1.jpeg" alt="Video Desarrollo Urbano">
+                        </picture>
+                        <video data-src="img/video 1.mp4" src="img/video 1.mp4" preload="metadata" poster="img/imagen 1.jpeg" controls muted></video>
+                        <figcaption class="item-overlay">
+                            <h3 data-i18n="projects.p2.title">Video: Desarrollo Urbano</h3>
+                            <p data-i18n="projects.p2.desc">Proceso constructivo y avances.</p>
+                        </figcaption>
+                    </figure>
+
+                    <!-- Imagen 2 -->
+                    <figure class="portfolio-item" data-type="image">
+                        <picture>
+                            <source srcset="img/imagen 2.jpeg" type="image/jpeg">
+                            <img src="img/imagen 2.jpeg" alt="Remodelación Interior Casa Lujo">
+                        </picture>
+                        <figcaption class="item-overlay">
+                            <h3 data-i18n="projects.p3.title">Remodelación de Villa</h3>
+                            <p data-i18n="projects.p3.desc">Transformación completa de interiores.</p>
+                        </figcaption>
+                    </figure>
+
+                    <!-- Video 2 -->
+                    <figure class="portfolio-item" data-type="video">
+                        <picture>
+                            <source srcset="img/imagen 2.jpeg" type="image/jpeg">
+                            <img src="img/imagen 2.jpeg" alt="Video Proceso de Obra">
+                        </picture>
+                        <video data-src="img/video 2.mp4" src="img/video 2.mp4" preload="metadata" poster="img/imagen 2.jpeg" controls muted></video>
+                        <figcaption class="item-overlay">
+                            <h3 data-i18n="projects.p4.title">Video: Proceso de Obra</h3>
+                            <p data-i18n="projects.p4.desc">Nuestra metodología de trabajo en acción.</p>
+                        </figcaption>
+                    </figure>
+                </div>
+            </div>
+        </section>
+
+        <section id="testimonios" class="testimonials-section">
+            <div class="container">
+                <h2 class="section-title" data-aos="fade-up" data-i18n="testimonials.title">Lo que dicen nuestros clientes</h2>
+                <div class="testimonial-carousel">
+                    <div class="testimonial-card active">
+                        <picture>
+                            <source srcset="img/client1.webp" type="image/webp">
+                            <source srcset="img/client1.jpg" type="image/jpeg">
+                            <img class="testimonial-photo" src="img/client1.svg" alt="Sofía Ramírez">
+                        </picture>
+                        <i class="fas fa-quote-left"></i>
+                        <p data-i18n="testimonials.t1.text">"El equipo superó mis expectativas. Calidad y cumplimiento en tiempos."</p>
+                        <h4 data-i18n="testimonials.t1.author">- Arq. Sofía Ramírez</h4>
+                    </div>
+                    <div class="testimonial-card">
+                        <picture>
+                            <source srcset="img/client2.webp" type="image/webp">
+                            <source srcset="img/client2.jpg" type="image/jpeg">
+                            <img class="testimonial-photo" src="img/client2.svg" alt="Carlos Mendoza">
+                        </picture>
+                        <i class="fas fa-quote-left"></i>
+                        <p data-i18n="testimonials.t2.text">"Excelente comunicación y resultados, entregaron en tiempo y forma."</p>
+                        <h4 data-i18n="testimonials.t2.author">- Carlos Mendoza</h4>
+                    </div>
+                    <div class="testimonial-card">
+                        <picture>
+                            <source srcset="img/client3.webp" type="image/webp">
+                            <source srcset="img/client3.jpg" type="image/jpeg">
+                            <img class="testimonial-photo" src="img/client3.svg" alt="Dra. Elena Torres">
+                        </picture>
+                        <i class="fas fa-quote-left"></i>
+                        <p data-i18n="testimonials.t3.text">"Recomiendo para proyectos de alto estándar y atención detallada."</p>
+                        <h4 data-i18n="testimonials.t3.author">- Dra. Elena Torres</h4>
+                    </div>
+                </div>
+                <div class="carousel-indicators">
+                    <span class="dot active" data-index="0"></span>
+                    <span class="dot" data-index="1"></span>
+                    <span class="dot" data-index="2"></span>
+                </div>
+            </div>
+        </section>
+
+        <section id="presupuesto" class="budget-section">
+            <div class="container">
+                <div class="budget-wrapper">
+                    <div class="budget-card" data-aos="fade-right">
+                        <h2 data-i18n="budget.title">Estima tu Proyecto</h2>
+                        <label for="tipo-obra" data-i18n="budget.tipo">Tipo de Obra:</label>
+                        <select id="tipo-obra">
+                            <option value="550">Obra Civil Básica (m²)</option>
+                            <option value="1200">Remodelación Media (m²)</option>
+                            <option value="2500">Construcción & Acabados Premium (m²)</option>
+                        </select>
+                        <label for="metros" data-i18n="budget.metros">Metros Cuadrados:</label>
+                        <input type="number" id="metros" placeholder="Ej: 150" min="1" data-i18n-placeholder="budget.placeholder.metros">
+                        <button onclick="calcularPresupuesto()" class="btn-primary" data-i18n="budget.button">Calcular Estimado</button>
+                        <div id="resultado-presupuesto" class="resultado" data-i18n="budget.result">Total Estimado: <span>$0.00 MXN</span></div>
+                        <small data-i18n="budget.note">*Costo referencial. El presupuesto final requiere una visita técnica.</small>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contacto" class="contact">
+            <div class="container contact-content">
+                <h2 class="section-title" data-aos="fade-up" data-i18n="contact.title">Hablemos de tu Próximo Proyecto</h2>
+                <div class="contact-grid">
+                    <div class="contact-info" data-aos="fade-right">
+                        <h3>Información de Contacto</h3>
+                        <p><i class="fas fa-map-marker-alt"></i> Av. Reforma 400, Col. Juárez, CDMX.</p>
+                        <p><i class="fas fa-phone-alt"></i> +52 1 234 567 890</p>
+                        <p><i class="fas fa-envelope"></i> info@miguelflores.com</p>
+                        <p><i class="fas fa-clock"></i> Lunes - Viernes: 9:00 AM - 6:00 PM</p>
+                    </div>
+                    <div class="contact-form-wrapper" data-aos="fade-left">
+                        <h3 data-i18n="contact.formTitle">Envía un Mensaje Directo</h3>
+                        <form id="whatsappContactForm">
+                            <input type="text" id="contactName" placeholder="Tu Nombre Completo" required data-i18n-placeholder="contact.placeholder.name">
+                            <input type="email" id="contactEmail" placeholder="Tu Correo Electrónico" required data-i18n-placeholder="contact.placeholder.email">
+                            <textarea id="contactMessage" placeholder="Describe tu proyecto..." rows="5" required data-i18n-placeholder="contact.placeholder.message"></textarea>
+                            <button type="submit" class="btn-primary" data-i18n="contact.button">Enviar por WhatsApp</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-col" data-aos="fade-up">
+                <div class="logo">MIGUEL<span>FLORES</span></div>
+                <p>Más de 15 años transformando espacios con enfoque en calidad y seguridad.</p>
+                <div class="footer-social">
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+            </div>
+            <div class="footer-col" data-aos="fade-up" data-aos-delay="100">
+                <h3>Servicios Clave</h3>
+                <ul>
+                    <li><a href="#servicios">Construcción General</a></li>
+                    <li><a href="#servicios">Remodelaciones</a></li>
+                    <li><a href="#servicios">Acabados</a></li>
+                    <li><a href="#presupuesto">Cotización</a></li>
+                </ul>
+            </div>
+            <div class="footer-col" data-aos="fade-up" data-aos-delay="200">
+                <h3>Enlaces</h3>
+                <ul>
+                    <li><a href="#contacto">Contacto</a></li>
+                    <li><a href="#testimonios">Testimonios</a></li>
+                    <li><a href="#">Aviso de Privacidad</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Miguel Flores Construcciones. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- Lightbox para galería -->
+    <div id="lightbox" class="lightbox hidden" aria-hidden="true">
+        <button class="lightbox-close" id="lightboxClose" aria-label="Cerrar">&times;</button>
+        <div class="lightbox-content" id="lightboxContent"></div>
+    </div>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
